@@ -1,4 +1,4 @@
-# roblox-studio-standards
+# Roblox Studio Standards
 <img width="1200" height="630" alt="before-after-skillpreview" src="https://github.com/user-attachments/assets/52a3f57b-88ab-4184-ad0d-a20306c5486a" />
 
 > [!NOTE]
