@@ -46,4 +46,14 @@ this to your global agent instructions (for example `AGENTS.md` or `CLAUDE.md`):
 
 ## License
 
-No license has been specified yet.
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
+Copyright (c) 2026 hypocalcemia. Licensed under
+[Creative Commons Attribution-NonCommercial 4.0 International](LICENSE).
+
+- ✅ **Free to use** in your own projects, including Roblox games you publish.
+- ✅ **Free to share, fork and adapt**, as long as you give credit and link back here.
+- ❌ **No commercial use of the skill itself.** That means no selling it, bundling it
+  into paid products, skill packs or courses, or offering it as part of a paid service.
+
+If you want to use it commercially, open an issue to ask about permission.
