@@ -27,6 +27,65 @@ The full rule text is in [`SKILL.md`](SKILL.md).
 
 ## Installation
 
+### Quick install (npx / bunx)
+
+Install with the [`skills`](https://skills.sh/) CLI. It detects your agents
+(OpenCode, Claude Code, Cursor, Codex and others) and puts the skill in the right
+folders. Use whichever runner you have:
+
+```sh
+# npm
+npx skills add hypocalcemia/roblox-studio-standards
+
+# Bun
+bunx skills add hypocalcemia/roblox-studio-standards
+```
+
+By default the skill installs into the **current project**. Use these flags to change that:
+
+| Goal | Command |
+| --- | --- |
+| Install for your user (all projects) | `npx skills add hypocalcemia/roblox-studio-standards -g` |
+| Install for specific agents only | `npx skills add hypocalcemia/roblox-studio-standards -a opencode claude-code` |
+| Install for every supported agent, no prompts | `npx skills add hypocalcemia/roblox-studio-standards --all` |
+| Copy files instead of symlinking | `npx skills add hypocalcemia/roblox-studio-standards --copy` |
+| Preview what's in the repo without installing | `npx skills add hypocalcemia/roblox-studio-standards --list` |
+
+Every command here also works with `bunx` in place of `npx`.
+
+### Updating
+
+```sh
+# Check whether a newer version is available (doesn't install anything)
+npx skills check roblox-studio-standards
+
+# Update to the latest version
+npx skills update roblox-studio-standards
+
+# Update global (user-level) installs only
+npx skills update roblox-studio-standards -g
+```
+
+### Managing and removing
+
+```sh
+# List installed skills (add -g for global ones)
+npx skills list
+
+# Uninstall (add -g if you installed it globally)
+npx skills remove roblox-studio-standards
+```
+
+### Try it without installing
+
+Generate a one-off prompt for an agent from the skill:
+
+```sh
+npx skills use hypocalcemia/roblox-studio-standards@roblox-studio-standards | claude
+```
+
+### Manual install
+
 Clone or copy this folder into your agent's skills directory. For example:
 
 - **OpenCode:** `~/.config/opencode/skills/roblox-studio-standards/`
@@ -35,6 +94,10 @@ Clone or copy this folder into your agent's skills directory. For example:
 ```sh
 git clone https://github.com/hypocalcemia/roblox-studio-standards.git ~/.config/opencode/skills/roblox-studio-standards
 ```
+
+To update a manual install, run `git pull` inside that folder.
+
+### Make sure it loads
 
 The agent finds the skill through the `name` and `description` frontmatter in
 `SKILL.md`. To make sure it loads on every Roblox task, you can add a line like
@@ -47,6 +110,7 @@ this to your global agent instructions (for example `AGENTS.md` or `CLAUDE.md`):
 ## Requirements
 
 - An agent that supports `SKILL.md`-style skills (OpenCode, Claude Code or similar).
+- [Node.js](https://nodejs.org/) (for `npx`) or [Bun](https://bun.sh/) (for `bunx`), if you use the quick install.
 - Roblox Studio with the Studio MCP server connected, for the tools the rules refer to
   (`execute_luau`, `search_asset`, `insert_asset`, and so on).
 
