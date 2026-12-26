@@ -1,10 +1,16 @@
 # roblox-studio-standards
+<img width="1200" height="630" alt="before-after-skillpreview" src="https://github.com/user-attachments/assets/52a3f57b-88ab-4184-ad0d-a20306c5486a" />
 
-An agent skill that gives AI coding agents a short set of rules for building
-Roblox experiences through the Roblox Studio MCP server. It keeps agents from
-falling into common anti-patterns such as generating worlds at runtime, making
-one tool call per instance, building characters out of blocks, and laying out
-UI in fixed pixels.
+> [!NOTE]
+> **Left (Before):** Most objects and UI elements are generated at runtime, leading to missing UI, repetitive geometry, and visual/mechanical glitches.  
+> **Right (After):** Pre-built, persistent Studio instances with clean proportions, varied environment assets, and properly scaled UI (`SHOP`).
+
+An agent skill that gives AI coding agents a short set of rules for building Roblox experiences through the **Roblox Studio MCP server**. It keeps agents from falling into common anti-patterns, such as:
+
+* Generating worlds at runtime
+* Making one tool call per instance
+* Building characters out of basic blocks
+* Laying out UI in fixed pixels
 
 ## What the skill enforces
 
